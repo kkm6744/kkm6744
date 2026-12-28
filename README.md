@@ -1,17 +1,17 @@
-# What would your GitHub year look like as a train?
+# My GitHub year by rail
 
-[![Git by Rail. A pixel train crosses a frozen lake under the northern lights. A marker follows each passing week on the sample calendar.](./aurora.svg)](https://kkm6744.github.io/git-by-rail/?theme=aurora&speed=fast&strip=1)
+[![Git by Rail. A pixel train crosses a frozen lake under the northern lights. A marker follows each passing week on my public contribution calendar.](./git-by-rail.svg)](https://kkm6744.github.io/git-by-rail/?theme=aurora&speed=fast&strip=1)
+
+This train runs on my last 52 weeks of public GitHub activity. [Git by Rail refreshes it daily](https://github.com/kkm6744/kkm6744/actions/workflows/rail.yml).
 
 **One carriage is a week. Each window is a day.** Watch the marker under the calendar as a carriage crosses the middle of the bridge. The brighter the window, the busier the day.
 
 [**Make your own train**](https://kkm6744.github.io/git-by-rail/?theme=aurora&speed=fast&strip=1) · [Git by Rail on GitHub](https://github.com/kkm6744/git-by-rail) · [中文体验](https://kkm6744.github.io/git-by-rail/?lang=zh&theme=aurora&speed=fast&strip=1)
 
 <details>
-<summary>The train above uses sample data. What does my real one look like?</summary>
+<summary>See the same railway with a busier sample calendar</summary>
 
-![My public GitHub contribution calendar for the 52 weeks ending December 28, 2026, rendered as a train.](./kkm6744.svg)
-
-My public calendar, captured on December 28, 2026. Look at the last carriage.
+[![Git by Rail with fictional data for all 52 weeks.](./aurora.svg)](https://kkm6744.github.io/git-by-rail/?theme=aurora&speed=fast&strip=1)
 
 </details>
 
